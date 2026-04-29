@@ -1,0 +1,243 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --ink: #2f2a26;
+  --ink-soft: #5a4a42;
+  --paper: #f8f4ea;
+  --paper-card: #efe6d8;
+  --accent: #6b4f3a;
+}
+
+/* Body */
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  background-color: #f8f6f1;
+  background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+  color: #2a2a2a;
+  padding: 0;
+}
+
+/* Header */
+header {
+  text-align: center;
+  background: url("images/paper.jpg");
+  background-size: cover;
+  padding: 40px 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+header p {
+  margin: 10px 0;
+}
+
+.profile-pic {
+  max-width: 140px;
+  border-radius: 50%;
+  margin-top: 20px;
+  border: 4px solid white;
+  transition: transform 0.3s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.05);
+}
+
+/* Nav */
+nav {
+  background: white;
+  padding: 10px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #0077cc;
+  font-weight: 600;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background-color: #0077cc;
+  transition: width 0.3s ease;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #5a4a42; /* ink / sepia tone to match paper theme */
+  font-weight: 600;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background-color: #6b4f3a;
+  transition: width 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #2f2a26; /* darker ink on hover */
+}
+
+nav ul li a:hover::after {
+  width: 100%;
+}
+
+/* Main */
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* Section Cards */
+section {
+  background: var(--paper-card);
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+  transition: transform 0.2s ease;
+}
+
+section:hover {
+  transform: translateY(-3px);
+}
+
+/* Section headings */
+main h2 {
+  margin-bottom: 15px;
+  color: var(--accent);
+  font-size: 1.5rem;
+}
+
+/* Subheadings */
+section h3 {
+  margin-top: 10px;
+  color: var(--ink);
+}
+
+/* Paragraph readability */
+section p {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+
+/* Skills Grid */
+section ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+section ul li {
+  background: rgba(255,255,255,0.4);
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+
+/* Project Images */
+.project-img {
+  max-width: 100%;
+  height: auto;
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.project-img:hover {
+  transform: scale(1.02);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+  background: var(--paper-card);
+  color: var(--ink);
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+  font-size: 0.9em;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+}
+
+.icon-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 12px;
+}
+
+.icon-links a {
+  color: #3b2f2a; /* dark ink brown */
+  font-size: 2rem;
+  transition: transform 0.2s ease, color 0.2s ease;
+  opacity: 0.9;
+  cursor: pointer;
+}
+
+.icon-links a:hover {
+  transform: translateY(-4px) scale(1.15);
+  color: #1f1a18;
+  opacity: 1;
+}
